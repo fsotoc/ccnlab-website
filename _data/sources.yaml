@@ -1,6 +1,25 @@
 
 # add elements to orcid-generated entries
 
+# Soto, 2026, Computational brain & behavior
+- id: pmid:42774305
+  image: images/research/soto-2026.png
+  buttons:
+    - type: pdf
+      link: pdf/CBB.26.s.pdf
+
+# Tordjman et al., 2026, Proc Royal Soc B
+- id: pmid:42379598
+  image: images/research/tordjman-etal-2026.png
+  publisher: Proceedings of the Royal Society B
+  buttons:
+    - type: pdf
+      link: https://royalsocietypublishing.org/rspb/article-pdf/doi/10.1098/rspb.2026.0515/6150056/rspb.2026.0515.pdf
+    - type: data
+      link: https://osf.io/pwd5t
+    - type: preregistration
+      link: https://osf.io/fzwds
+
 # Hosseini & Soto, 2026, Cortex
 - id: doi:10.1016/j.cortex.2026.02.006
   image: images/research/hosseini-soto-2026.png
