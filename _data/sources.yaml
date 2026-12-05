@@ -397,3 +397,9 @@
 
 - id: pmid:40322618
   remove: true
+
+- id: pmid:41763190
+  remove: true
+
+- id: pmid:42460406
+  remove: true
