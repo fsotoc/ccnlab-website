@@ -1,39 +1,52 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1016/j.cortex.2026.02.006
+- id: pmid:42774305
+  title: 'All Models Are Wrong, but Useful Models Reveal Their Limits: Constrained
+    Understanding as an Antidote to Scientific Self-Deception.'
+  authors:
+  - Fabian A Soto
+  publisher: Computational brain & behavior
+  date: '2026-04-14'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/42774305
+  orcid: 0000-0002-1001-679X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:42379598
+  title: 'Motion-from-structure in face perception: expectations of natural face motion
+    depend on face shape.'
+  authors:
+  - Raphael Tordjman
+  - Emily Renae Martin
+  - Fabian Aurelio Soto
+  publisher: Proceedings. Biological sciences
+  date: '2026-07-01'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/42379598
+  orcid: 0000-0002-1001-679X
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:41763190
   title: Invariant versus context-specific representation of face shape and motion
-    in the face network
+    in the face network.
   authors:
-  - S. Sanaz Hosseini
-  - Fabian A. Soto
-  publisher: Cortex
-  date: '2026-04-01'
-  link: https://doi.org/hbqz49
+  - S Sanaz Hosseini
+  - Fabian A Soto
+  publisher: Cortex; a journal devoted to the study of the nervous system and behavior
+  date: '2026-02-13'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/41763190
   orcid: 0000-0002-1001-679X
-  plugin: sources.py
-  file: sources.yaml
-  image: images/research/hosseini-soto-2026.png
-  buttons:
-  - type: pdf
-    link: pdf/MS.hs.2026.Journal.pdf
-  - type: data
-    link: https://openneuro.org/datasets/ds007369
-  - type: data
-    link: https://osf.io/q2v68
-  - type: preregistration
-    link: https://osf.io/snrm4
-- id: doi:10.1007/s42113-024-00227-3
-  title: Leveraging Psychophysics to Infer the Mechanisms of Encoding Change in Vision
+  plugin: orcid.py
+  file: orcid.yaml
+- id: pmid:42460406
+  title: Leveraging Psychophysics to Infer the Mechanisms of Encoding Change in Vision.
   authors:
-  - Jason S. Hays
-  - Fabian A. Soto
-  publisher: Computational Brain &amp; Behavior
-  date: '2025-01-01'
-  link: https://doi.org/g8z7w4
+  - Jason S Hays
+  - Fabian A Soto
+  publisher: Computational brain & behavior
+  date: '2024-11-08'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/42460406
   orcid: 0000-0002-1001-679X
-  plugin: sources.py
-  file: sources.yaml
-  image: https://pbs.twimg.com/media/EUiOF-0X0AMwfB_?format=png&name=small
+  plugin: orcid.py
+  file: orcid.yaml
 - id: pmid:40062691
   title: Exploring the role of post-error processing in social anxiety across age.
   authors:
@@ -721,6 +734,27 @@
   orcid: 0000-0002-1001-679X
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1016/j.cortex.2026.02.006
+  title: Invariant versus context-specific representation of face shape and motion
+    in the face network
+  authors:
+  - S. Sanaz Hosseini
+  - Fabian A. Soto
+  publisher: Cortex
+  date: '2026-04-01'
+  link: https://doi.org/hbqz49
+  image: images/research/hosseini-soto-2026.png
+  buttons:
+  - type: pdf
+    link: pdf/MS.hs.2026.Journal.pdf
+  - type: data
+    link: https://openneuro.org/datasets/ds007369
+  - type: data
+    link: https://osf.io/q2v68
+  - type: preregistration
+    link: https://osf.io/snrm4
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1038/s41598-025-33545-y
   title: Shape information used for face identity and expression recognition is highly
     versatile and context specific
@@ -755,6 +789,17 @@
   buttons:
   - type: pdf
     link: https://journalofcognition.org/articles/442/files/680f607c5c430.pdf
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s42113-024-00227-3
+  title: Leveraging Psychophysics to Infer the Mechanisms of Encoding Change in Vision
+  authors:
+  - Jason S. Hays
+  - Fabian A. Soto
+  publisher: Computational Brain &amp; Behavior
+  date: '2025-01-01'
+  link: https://doi.org/g8z7w4
+  image: https://pbs.twimg.com/media/EUiOF-0X0AMwfB_?format=png&name=small
   plugin: sources.py
   file: sources.yaml
 - id: pmid:38839717
