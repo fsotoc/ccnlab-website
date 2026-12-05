@@ -36,29 +36,6 @@
     link: https://osf.io/pwd5t
   - type: preregistration
     link: https://osf.io/fzwds
-- id: pmid:41763190
-  title: Invariant versus context-specific representation of face shape and motion
-    in the face network.
-  authors:
-  - S Sanaz Hosseini
-  - Fabian A Soto
-  publisher: Cortex; a journal devoted to the study of the nervous system and behavior
-  date: '2026-02-13'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/41763190
-  orcid: 0000-0002-1001-679X
-  plugin: orcid.py
-  file: orcid.yaml
-- id: pmid:42460406
-  title: Leveraging Psychophysics to Infer the Mechanisms of Encoding Change in Vision.
-  authors:
-  - Jason S Hays
-  - Fabian A Soto
-  publisher: Computational brain & behavior
-  date: '2024-11-08'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/42460406
-  orcid: 0000-0002-1001-679X
-  plugin: orcid.py
-  file: orcid.yaml
 - id: pmid:40062691
   title: Exploring the role of post-error processing in social anxiety across age.
   authors:
