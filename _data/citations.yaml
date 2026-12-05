@@ -789,6 +789,9 @@
   date: '2025-01-01'
   link: https://doi.org/g8z7w4
   image: https://pbs.twimg.com/media/EUiOF-0X0AMwfB_?format=png&name=small
+  buttons:
+  - type: pdf
+    link: pdf/CBB.25.hs.pdf
   plugin: sources.py
   file: sources.yaml
 - id: pmid:38839717
